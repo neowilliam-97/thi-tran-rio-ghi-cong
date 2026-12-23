@@ -31,5 +31,5 @@ Lấy từ [Universal LPC Spritesheet Character Generator](https://github.com/Li
 
 ## Phông chữ
 
-- VT323, [SIL Open Font License](VT323-Regular-OFL.txt)
-- Noto Sans, [Apache 2.0](NotoSans-LICENSE.txt), [thông báo bản quyền](NotoSans-NOTICE.txt)
+- VT323, [SIL Open Font License](phong-chu/VT323-Regular-OFL.txt)
+- Noto Sans, [Apache 2.0](phong-chu/NotoSans-LICENSE.txt), [thông báo bản quyền](phong-chu/NotoSans-NOTICE.txt)
