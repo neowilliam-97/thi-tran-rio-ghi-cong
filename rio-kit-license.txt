@@ -1,0 +1,8 @@
+Rio wardrobe artwork from Universal LPC Sprite Sheet Character Generator. Source commit 5062450da9533a28e24c80fb5da959af3c225b82
+https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/tree/5062450da9533a28e24c80fb5da959af3c225b82
+See rio-kit-credits.csv for creators, individual licenses, and original sources. The assets are cropped to locomotion frames and may use source palette variants. No generator program code is bundled. Individual compatible licenses: CC0, OGA-BY 3.0, CC-BY 3.0/4.0, CC-BY-SA 3.0/4.0. Sheet files covered by share-alike remain available under their applicable artwork licenses, independently of the game code.
+https://opengameart.org/content/oga-by-30-faq
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Work animations use cropped and rearranged LPC action frames. Run, emote and happy-face frames are unchanged LPC frames. See rio-work87-local.csv, rio-work87-online.csv and rio-act198.csv for the corresponding artists, sources and licenses.

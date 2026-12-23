@@ -1,0 +1,5 @@
+Park bridge artwork: Isometric Bridges, by Chibizilla.
+Original: https://opengameart.org/content/isometric-bridges
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes for Rio: original planks and posts cropped, reprojected and assembled to fit the existing crossing; front railing stored separately for character occlusion.

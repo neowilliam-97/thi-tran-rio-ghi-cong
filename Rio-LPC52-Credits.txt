@@ -1,0 +1,6 @@
+LPC Hand Tools - https://opengameart.org/content/lpc-hand-tools
+https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/tree/master/spritesheets/tools
+Hoe - bluecarrot16, JaidynReiman (color reduction), Pierre Vigier (pvigier), Johannes Sjolund (wulax), Inboxninja.
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+Watering Can - bluecarrot16. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Original foreground/background thrust PNGs unchanged. Animation timing in Rio by Rio team.

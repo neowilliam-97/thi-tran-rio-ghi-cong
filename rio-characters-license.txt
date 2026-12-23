@@ -1,0 +1,7 @@
+Rio / Universal LPC sprite credits
+
+Detailed attribution: rio-lpc-credits.csv
+Artwork sourced from: https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/5062450da9533a28e24c80fb5da959af3c225b82/
+LPC asset licenses selected: OGA-BY 3.0 (https://static.opengameart.org/OGA-BY-3.0.txt) or CC0 (https://creativecommons.org/publicdomain/zero/1.0/) as indicated in CSV.
+Source art retained as separate PNG sheets; Rio applies layering and frame selection at runtime.
+This notice concerns the LPC art, not the game code.
